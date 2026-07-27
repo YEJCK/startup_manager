@@ -1,0 +1,23 @@
+# 编译产物
+*.exe
+*.o
+*.obj
+*.res
+*.RES
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+
+# 编辑器 / IDE
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln
+*.vcxproj*
+
+# 系统
+Thumbs.db
+desktop.ini

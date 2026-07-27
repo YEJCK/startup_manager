@@ -1,0 +1,2 @@
+/* startup_manager.rc — 嵌入管理员权限 manifest */
+1 24 "startup_manager.manifest"
